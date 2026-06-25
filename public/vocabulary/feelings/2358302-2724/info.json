@@ -1,0 +1,13 @@
+{
+  "user": {
+    "username": "Jerson Otero",
+    "profileImage": "https://randomuser.me/api/portraits/men/45.jpg",
+    "socialLink": "@jersondev_24"
+  },
+  "words": [
+    { "id": 1, "en": "curious", "es": "curioso" },
+    { "id": 2, "en": "confident", "es": "seguro" },
+    { "id": 3, "en": "lonely", "es": "solitario" },
+    { "id": 4, "en": "grateful", "es": "agradecido" }
+  ]
+}
